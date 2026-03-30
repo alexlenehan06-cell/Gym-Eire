@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GymÉire Services - Weight training, cardio, group fitness classes, personal training, nutrition coaching and more across all Irish locations.">
+    <meta name="keywords" content="gym services Ireland, personal training, group fitness classes, weight training, cardio Ireland">
+    <title>GymÉire | Our Services - Weight Training, Classes & More</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Gym<span class="logo-accent">Éire</span></span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Join Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1600&q=80');">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Our <span class="accent">Services</span></h1>
+            <p>Everything you need to reach your peak performance</p>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Services</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Services Introduction -->
+    <section class="services-intro section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Offer</span>
+                <h2>World-Class Facilities, <span class="accent">Irish Heart</span></h2>
+                <p>From beginner to elite athlete, GymÉire has the services, equipment, and expertise to take you to the next level. Creativity is key for innovation — and at GymÉire, we're constantly innovating our services to give you the best fitness experience in Ireland.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Services -->
+    <section class="main-services section-padding" id="weights">
+        <div class="container">
+
+            <!-- Weight Training -->
+            <div class="service-block" id="weights">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700&q=80" alt="Weight Training at GymÉire" loading="lazy">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon-large">&#127959;</div>
+                    <span class="section-tag">Strength & Power</span>
+                    <h2>Weight Training</h2>
+                    <p>Our weight training zones are equipped with the very best in free weights, barbells, dumbbells, and cable machines. Whether you're a powerlifter, bodybuilder, or simply want to build functional strength, our facilities have everything you need.</p>
+                    <ul class="service-list">
+                        <li>Olympic lifting platforms</li>
+                        <li>5–100kg dumbbell range</li>
+                        <li>Full cable and machine circuit</li>
+                        <li>Dedicated squat racks (12+ per gym)</li>
+                        <li>Strongman equipment zones</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Start Lifting</a>
+                </div>
+            </div>
+
+            <!-- Cardio -->
+            <div class="service-block reverse" id="cardio">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=700&q=80" alt="Cardio Equipment at GymÉire" loading="lazy">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon-large">&#10024;</div>
+                    <span class="section-tag">Cardiovascular Fitness</span>
+                    <h2>Cardio Training</h2>
+                    <p>Our state-of-the-art cardio zones feature the latest in cardiovascular equipment. With 50+ machines per location and built-in entertainment systems, your cardio sessions will fly by.</p>
+                    <ul class="service-list">
+                        <li>Treadmills with incline & speed programs</li>
+                        <li>Assault bikes & rowing machines</li>
+                        <li>Stair climbers & ellipticals</li>
+                        <li>Ski ergs & battle ropes</li>
+                        <li>Heart rate monitoring integration</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Get Cardio Fit</a>
+                </div>
+            </div>
+
+            <!-- Group Classes -->
+            <div class="service-block" id="classes">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=700&q=80" alt="Group Fitness Classes at GymÉire" loading="lazy">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon-large">&#127939;</div>
+                    <span class="section-tag">Community Fitness</span>
+                    <h2>Group Classes</h2>
+                    <p>Our group fitness programme offers over 200 weekly classes across all locations. From high-intensity HIIT to mindful yoga, our diverse timetable ensures there's something for everyone.</p>
+                    
+                    <!-- Accordion for Classes -->
+                    <div class="accordion" id="classesAccordion">
+                        <div class="accordion-item">
+                            <button class="accordion-header" aria-expanded="false">
+                                HIIT & Conditioning
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-body">
+                                <p>High-Intensity Interval Training sessions designed to maximise calorie burn and build cardiovascular fitness. Classes run 45 minutes, 6 days a week.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header" aria-expanded="false">
+                                Yoga & Mindfulness
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-body">
+                                <p>From beginner Hatha to advanced Vinyasa flow, our yoga classes help build flexibility, balance, and mental clarity. Mindfulness meditation sessions also available.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header" aria-expanded="false">
+                                Spin Cycling
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-body">
+                                <p>High-energy indoor cycling sessions with expert instructors and curated playlists. Perfect for improving cardiovascular endurance and leg strength.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header" aria-expanded="false">
+                                Pilates & Core
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-body">
+                                <p>Focused on core strength, posture, and flexibility. Pilates classes suit all fitness levels and are particularly popular for injury rehabilitation.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header" aria-expanded="false">
+                                Boxing & Martial Arts
+                                <span class="accordion-icon">+</span>
+                            </button>
+                            <div class="accordion-body">
+                                <p>Learn proper boxing technique, build functional fitness, and relieve stress in our dedicated martial arts studio. Classes for all levels from beginner to intermediate.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">Book a Class</a>
+                </div>
+            </div>
+
+            <!-- Personal Training -->
+            <div class="service-block reverse" id="pt">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=700&q=80" alt="Personal Training at GymÉire" loading="lazy">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon-large">&#128200;</div>
+                    <span class="section-tag">1-on-1 Coaching</span>
+                    <h2>Personal Training</h2>
+                    <p>Our certified personal trainers are the heart of GymÉire. Each coach brings a unique speciality, from sports performance to weight loss and rehabilitation. With patience, perseverance, and expert knowledge, they'll guide you to your goals.</p>
+                    <ul class="service-list">
+                        <li>Initial fitness assessment & body composition analysis</li>
+                        <li>Fully personalised training programme</li>
+                        <li>Nutritional guidance and meal planning</li>
+                        <li>Progress tracking and regular reviews</li>
+                        <li>Online support between sessions</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Meet Your Trainer</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Additional Services Grid -->
+    <section class="extra-services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">More From GymÉire</span>
+                <h2>Complete <span class="accent">Wellness</span> Solution</h2>
+            </div>
+            <div class="extra-grid">
+                <div class="extra-card">
+                    <div class="extra-icon">&#127869;</div>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Work with our registered dietitians to create a sustainable eating plan that complements your training and accelerates your results.</p>
+                </div>
+                <div class="extra-card">
+                    <div class="extra-icon">&#128705;</div>
+                    <h3>Recovery Suite</h3>
+                    <p>Ice baths, infrared saunas, and massage therapy stations available at all locations. Recover faster, perform better.</p>
+                </div>
+                <div class="extra-card">
+                    <div class="extra-icon">&#128241;</div>
+                    <h3>GymÉire App</h3>
+                    <p>Track workouts, book classes, monitor nutrition, and connect with your trainer — all from our free mobile app available on iOS and Android.</p>
+                </div>
+                <div class="extra-card">
+                    <div class="extra-icon">&#128105;</div>
+                    <h3>Women's Only Zone</h3>
+                    <p>A dedicated, comfortable women's training space available at all locations, with female-only equipment and classes.</p>
+                </div>
+                <div class="extra-card">
+                    <div class="extra-icon">&#127947;</div>
+                    <h3>Sports Performance</h3>
+                    <p>Specialist programmes for athletes and sports teams. Performance testing, plyometrics, speed and agility training.</p>
+                </div>
+                <div class="extra-card">
+                    <div class="extra-icon">&#128214;</div>
+                    <h3>Beginners Programme</h3>
+                    <p>New to the gym? Our 8-week beginners programme eases you in with structured sessions and constant support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">See It For Yourself</span>
+                <h2>A Day at <span class="accent">GymÉire</span></h2>
+                <p>Watch what a typical day looks like at our Dublin flagship location</p>
+            </div>
+            <div class="video-showcase">
+                <div class="video-container large-video">
+                    <iframe 
+                        src="https://www.youtube.com/embed/nRiEopkE-b0" 
+                        title="GymÉire Dublin Flagship Tour" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience <span class="accent">GymÉire?</span></h2>
+                <p>Start your free 7-day trial today. No credit card required.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">Gym<span class="logo-accent">Éire</span></span>
+                    <p>Ireland's premier gym chain, dedicated to helping every Irish person achieve their fitness potential.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="locations.html">Locations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#weights">Weight Training</a></li>
+                        <li><a href="#cardio">Cardio</a></li>
+                        <li><a href="#classes">Group Classes</a></li>
+                        <li><a href="#pt">Personal Training</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>&#128222; <a href="tel:+35316789000">+353 1 678 9000</a></p>
+                    <p>&#128231; <a href="mailto:info@gymeire.ie">info@gymeire.ie</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GymÉire. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

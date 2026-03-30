@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact GymÉire - Get in touch to join, book a free trial, or enquire about personal training. Available 7 days a week across all Irish locations.">
+    <meta name="keywords" content="contact GymÉire, gym membership Ireland, join gym Ireland, free trial gym">
+    <title>GymÉire | Contact Us & Join Today</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Gym<span class="logo-accent">Éire</span></span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Join Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=1600&q=80');">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Get In <span class="accent">Touch</span></h1>
+            <p>Join GymÉire today — your transformation starts with one message</p>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Contact</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <span class="section-tag">Send Us a Message</span>
+                    <h2>Start Your <span class="accent">Journey</span></h2>
+                    <p>Fill in the form below and a member of our team will get back to you within 24 hours.</p>
+
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <!-- Personal Details -->
+                        <div class="form-section-title">Personal Details</div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name <span class="required">*</span></label>
+                                <input type="text" id="firstName" name="firstName" placeholder="Séan" required minlength="2">
+                                <span class="error-msg" id="firstNameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name <span class="required">*</span></label>
+                                <input type="text" id="lastName" name="lastName" placeholder="O'Brien" required minlength="2">
+                                <span class="error-msg" id="lastNameError"></span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="sean@example.ie" required>
+                                <span class="error-msg" id="emailError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+353 87 123 4567" pattern="[+0-9\s\-()]{7,15}">
+                                <span class="error-msg" id="phoneError"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth <span class="required">*</span></label>
+                            <input type="date" id="dob" name="dob" required>
+                            <span class="error-msg" id="dobError"></span>
+                        </div>
+
+                        <!-- Membership Details -->
+                        <div class="form-section-title">Membership Interest</div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="enquiryType">Enquiry Type <span class="required">*</span></label>
+                                <select id="enquiryType" name="enquiryType" required>
+                                    <option value="">Select enquiry type...</option>
+                                    <option value="new-membership">New Membership</option>
+                                    <option value="free-trial">Free Trial</option>
+                                    <option value="personal-training">Personal Training</option>
+                                    <option value="group-classes">Group Classes</option>
+                                    <option value="corporate">Corporate Membership</option>
+                                    <option value="general">General Enquiry</option>
+                                </select>
+                                <span class="error-msg" id="enquiryTypeError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="membershipPlan">Membership Plan</label>
+                                <select id="membershipPlan" name="membershipPlan">
+                                    <option value="">Select a plan...</option>
+                                    <option value="starter">Starter – €29/month</option>
+                                    <option value="champion">Champion – €49/month</option>
+                                    <option value="elite">Elite – €79/month</option>
+                                    <option value="unsure">Not sure yet</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="preferredLocation">Preferred Location <span class="required">*</span></label>
+                                <select id="preferredLocation" name="preferredLocation" required>
+                                    <option value="">Select location...</option>
+                                    <option value="dublin-city">Dublin City Centre</option>
+                                    <option value="dublin-north">Dublin North (Drumcondra)</option>
+                                    <option value="dublin-south">Dublin South (Rathmines)</option>
+                                    <option value="dublin-west">Dublin West (Tallaght)</option>
+                                    <option value="cork">Cork City</option>
+                                    <option value="galway">Galway City</option>
+                                    <option value="limerick">Limerick</option>
+                                    <option value="waterford">Waterford</option>
+                                    <option value="kilkenny">Kilkenny</option>
+                                    <option value="sligo">Sligo</option>
+                                </select>
+                                <span class="error-msg" id="preferredLocationError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="startDate">Desired Start Date</label>
+                                <input type="date" id="startDate" name="startDate">
+                            </div>
+                        </div>
+
+                        <!-- Fitness Goals -->
+                        <div class="form-section-title">Fitness Goals</div>
+                        <div class="form-group">
+                            <label>Primary Goals <span class="required">*</span> (select all that apply)</label>
+                            <div class="checkbox-grid" id="goalsGroup">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="goals" value="weight-loss">
+                                    <span>Weight Loss</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="goals" value="muscle-gain">
+                                    <span>Muscle Gain</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="goals" value="cardio-fitness">
+                                    <span>Cardio Fitness</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="goals" value="flexibility">
+                                    <span>Flexibility</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="goals" value="sports-performance">
+                                    <span>Sports Performance</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="goals" value="general-health">
+                                    <span>General Health</span>
+                                </label>
+                            </div>
+                            <span class="error-msg" id="goalsError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="fitnessLevel">Current Fitness Level <span class="required">*</span></label>
+                            <div class="range-container">
+                                <input type="range" id="fitnessLevel" name="fitnessLevel" min="1" max="5" value="3" class="range-input">
+                                <div class="range-labels">
+                                    <span>Beginner</span>
+                                    <span>Intermediate</span>
+                                    <span>Advanced</span>
+                                    <span>Athlete</span>
+                                    <span>Elite</span>
+                                </div>
+                                <div class="range-value">Current level: <strong id="fitnessLevelDisplay">3 - Intermediate</strong></div>
+                            </div>
+                        </div>
+
+                        <!-- Additional Info -->
+                        <div class="form-section-title">Additional Information</div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us anything else about your fitness goals, questions, or special requirements..."></textarea>
+                            <span class="char-count"><span id="charCount">0</span>/500 characters</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="hearAbout">How did you hear about us?</label>
+                            <select id="hearAbout" name="hearAbout">
+                                <option value="">Select an option...</option>
+                                <option value="google">Google Search</option>
+                                <option value="social-media">Social Media</option>
+                                <option value="friend">Friend / Family</option>
+                                <option value="outdoor-ad">Outdoor Advertising</option>
+                                <option value="radio">Radio</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Consent -->
+                        <div class="form-section-title">Terms & Consent</div>
+                        <div class="form-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" id="marketingConsent" name="marketingConsent">
+                                <span>I'd like to receive updates about special offers, new classes, and GymÉire news by email.</span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" id="termsConsent" name="termsConsent" required>
+                                <span>I agree to GymÉire's <a href="#" class="form-link">Terms & Conditions</a> and <a href="#" class="form-link">Privacy Policy</a>. <span class="required">*</span></span>
+                            </label>
+                            <span class="error-msg" id="termsError"></span>
+                        </div>
+
+                        <!-- GDPR Note -->
+                        <div class="gdpr-note">
+                            <p>&#128274; <strong>GDPR Notice:</strong> Your data is processed in accordance with Irish GDPR legislation. We will never sell your personal data to third parties. You can request data deletion at any time by emailing <a href="mailto:privacy@gymeire.ie">privacy@gymeire.ie</a></p>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large btn-full" id="submitBtn">
+                            <span id="submitText">Send Message &amp; Join GymÉire</span>
+                            <span id="submitSpinner" class="btn-spinner hidden">&#9696;</span>
+                        </button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="formSuccess" class="form-success hidden">
+                        <div class="success-icon">&#9989;</div>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for getting in touch, <strong id="successName"></strong>! A member of our GymÉire team will contact you within 24 hours at <strong id="successEmail"></strong>.</p>
+                        <p>In the meantime, why not explore our <a href="services.html">services</a> or <a href="locations.html">find your nearest gym</a>?</p>
+                        <button class="btn btn-primary" id="resetFormBtn">Send Another Message</button>
+                    </div>
+                </div>
+
+                <!-- Contact Info Sidebar -->
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <h3>Contact Information</h3>
+                        <div class="contact-detail">
+                            <div class="contact-icon">&#128222;</div>
+                            <div>
+                                <strong>Phone</strong>
+                                <a href="tel:+35316789000">+353 1 678 9000</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-icon">&#128231;</div>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:info@gymeire.ie">info@gymeire.ie</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-icon">&#128205;</div>
+                            <div>
+                                <strong>Head Office</strong>
+                                <address>14 Fitness Quarter<br>Dublin 2, D02 XY45<br>Ireland</address>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="opening-hours-card">
+                        <h3>Opening Hours</h3>
+                        <div class="hours-table">
+                            <div class="hours-row">
+                                <span>Monday – Friday</span>
+                                <span class="hours-time">06:00 – 22:00</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Saturday</span>
+                                <span class="hours-time">07:00 – 21:00</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Sunday</span>
+                                <span class="hours-time">08:00 – 20:00</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Bank Holidays</span>
+                                <span class="hours-time">09:00 – 18:00</span>
+                            </div>
+                        </div>
+                        <p class="hours-note">&#128276; Hours may vary by location. Check the <a href="locations.html">Locations page</a> for specific times.</p>
+                    </div>
+
+                    <div class="social-card">
+                        <h3>Follow GymÉire</h3>
+                        <div class="social-grid">
+                            <a href="#" class="social-btn fb">Facebook</a>
+                            <a href="#" class="social-btn ig">Instagram</a>
+                            <a href="#" class="social-btn tw">Twitter/X</a>
+                            <a href="#" class="social-btn yt">YouTube</a>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Mini Accordion -->
+                    <div class="faq-card">
+                        <h3>Quick FAQs</h3>
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <button class="accordion-header" aria-expanded="false">
+                                    Is there a joining fee?
+                                    <span class="accordion-icon">+</span>
+                                </button>
+                                <div class="accordion-body">
+                                    <p>No joining fee! GymÉire has no hidden costs. The price you see is the price you pay.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header" aria-expanded="false">
+                                    Can I cancel anytime?
+                                    <span class="accordion-icon">+</span>
+                                </button>
+                                <div class="accordion-body">
+                                    <p>Yes! Monthly memberships can be cancelled with 30 days notice. Annual memberships include a full refund guarantee in the first 30 days.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header" aria-expanded="false">
+                                    Do you offer student discounts?
+                                    <span class="accordion-icon">+</span>
+                                </button>
+                                <div class="accordion-body">
+                                    <p>Absolutely! Students with a valid student ID receive 20% off all membership plans. Just present your ID at the front desk.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">Gym<span class="logo-accent">Éire</span></span>
+                    <p>Ireland's premier gym chain, dedicated to helping every Irish person achieve their fitness potential.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="locations.html">Locations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#weights">Weight Training</a></li>
+                        <li><a href="services.html#cardio">Cardio</a></li>
+                        <li><a href="services.html#classes">Group Classes</a></li>
+                        <li><a href="services.html#pt">Personal Training</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>&#128222; <a href="tel:+35316789000">+353 1 678 9000</a></p>
+                    <p>&#128231; <a href="mailto:info@gymeire.ie">info@gymeire.ie</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GymÉire. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find your nearest GymÉire location across Ireland. Gyms in Dublin, Cork, Galway, Limerick, and more. Get directions, opening hours and contact details.">
+    <meta name="keywords" content="GymÉire locations, gym near me Ireland, gym Dublin, gym Cork, gym Galway, gym Limerick">
+    <title>GymÉire | Explore Our Locations Across Ireland</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS for interactive maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Gym<span class="logo-accent">Éire</span></span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="locations.html" class="active">Locations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Join Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1548954928-5f5b5e6c3b6e?w=1600&q=80');">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Our <span class="accent">Locations</span></h1>
+            <p>10 world-class gyms across Ireland — find yours today</p>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Locations</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Location Finder -->
+    <section class="location-finder section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Find Your Gym</span>
+                <h2>GymÉire <span class="accent">Across Ireland</span></h2>
+                <p>Use our interactive map and location search to find the GymÉire nearest to you</p>
+            </div>
+
+            <!-- Geolocation and Search -->
+            <div class="location-controls">
+                <div class="location-search">
+                    <input type="text" id="locationSearch" placeholder="Search by city or county..." class="location-input">
+                    <button class="btn btn-primary" id="searchBtn">Search</button>
+                </div>
+                <button class="btn btn-outline" id="findMeBtn">
+                    &#128205; Use My Location
+                </button>
+                <div id="locationStatus" class="location-status"></div>
+            </div>
+
+            <!-- Weather Widget (OpenWeather API) -->
+            <div class="weather-section">
+                <div class="weather-header">
+                    <h3>&#9728;&#65039; Local Weather</h3>
+                    <p>Check the weather before you head out to train!</p>
+                </div>
+                <div id="weatherWidget" class="weather-widget">
+                    <div class="weather-loading">
+                        <div class="spinner"></div>
+                        <p>Allow location access to see local weather...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Map -->
+            <div class="map-section">
+                <h3>Interactive Gym Map</h3>
+                <div id="gymMap" class="gym-map"></div>
+            </div>
+
+            <!-- Location Cards Grid -->
+            <div class="locations-grid" id="locationsGrid">
+                <!-- Dynamically populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section class="amenities section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Every Location Includes</span>
+                <h2>World-Class <span class="accent">Amenities</span></h2>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <div class="amenity-icon">&#128704;</div>
+                    <h4>Free Parking</h4>
+                    <p>Dedicated parking at all suburban locations</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">&#127946;</div>
+                    <h4>Swimming Pool</h4>
+                    <p>25m heated pools at select locations</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">&#128705;</div>
+                    <h4>Sauna & Steam</h4>
+                    <p>Premium recovery facilities at every gym</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">&#128246;</div>
+                    <h4>Café & Juice Bar</h4>
+                    <p>Nutritious food and supplements on-site</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">&#128241;</div>
+                    <h4>Free Wi-Fi</h4>
+                    <p>High-speed internet throughout</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">&#128100;</div>
+                    <h4>Changing Rooms</h4>
+                    <p>Spacious, secure facilities with lockers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Visit <span class="accent">GymÉire?</span></h2>
+                <p>Book a free tour at your nearest location today.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Book a Free Tour</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">Gym<span class="logo-accent">Éire</span></span>
+                    <p>Ireland's premier gym chain, dedicated to helping every Irish person achieve their fitness potential.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="locations.html">Locations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Locations</h4>
+                    <ul>
+                        <li><a href="#">Dublin City</a></li>
+                        <li><a href="#">Dublin North</a></li>
+                        <li><a href="#">Cork City</a></li>
+                        <li><a href="#">Galway</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>&#128222; <a href="tel:+35316789000">+353 1 678 9000</a></p>
+                    <p>&#128231; <a href="mailto:info@gymeire.ie">info@gymeire.ie</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GymÉire. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV/XN/sp38=" crossorigin=""></script>
+    <script src="main.js"></script>
+    <script src="locations.js"></script>
+</body>
+</html>
